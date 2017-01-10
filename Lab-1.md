@@ -17,6 +17,8 @@ You may use [Test Tokens](https://api.slack.com/docs/oauth-test-tokens) for this
 
 ## Requirements
 
+It is expected that you will use Java for this assignment. If you strongly prefer to use another language speak with me during office hours and I will consider your request.
+
 Your client will support two operations:
 
 1. GETUSERS - List IDs of all users who have posted to a given channel.
