@@ -71,7 +71,7 @@ You are always invited to see me during office hours *before* your submission is
 
 ## Submission
 
-Your work must be submitted in your github repository in **<username>-lab1**. 
+Your work must be submitted in your github repository in **`<username>-lab1`**. 
 
 Work submitted in misnamed directories may earn a 0.
 
