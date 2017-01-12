@@ -1,7 +1,7 @@
 Lab 1 - Slack Client
 ====================
 
-## Due Monday, Jan 30, 2017 - 5:00pm
+## Due Wednesday, Feb 1, 2017 - 5:00pm
 
 For this assignment you will build a very simple [Slack](https://slack.com/) web client. The goals of this assignment are as follows:
 
