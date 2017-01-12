@@ -67,7 +67,7 @@ At minimum, your program must pass the following tests:
 5. Handles bad token.
 6. Handles bad channel name.
 
-Part of your grade will also be dependent on your design. You are expected to have a well-designed program with modular classes that could be reused in other programs (e.g., an argument parser). Students with the top designs will be invited (not required) to show their designs to the class during lecture for extra credit.
+Part of your grade will also be dependent on your design. You are expected to have a well-designed program with modular classes that could be reused in other programs (e.g., an argument parser). Students with the top designs will be invited (not required) to show their designs to the class during lecture for extra credit. If you are interested in being considered for this opportunity please note that in a comment above your main method.
 
 You are always invited to see me during office hours *before* your submission is due to review your code. I'll be happy to provide feedback and suggestions.
 
