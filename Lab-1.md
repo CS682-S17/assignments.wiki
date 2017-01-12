@@ -42,7 +42,7 @@ java MySlackBot -token <token> -getusers -channel <channel_name>
 
 - The value following the `-token` flag will be the token provided by the Test token generator.
 - The `-getusers` flag simply specifies that that is the desired operation.
-- The value following the `-channel` flag will be the channel *name*, e.g., random or apitesting. Note that some API methods may require you to translate from the channel *name* to the channel *ID*.`
+- The value following the `-channel` flag will be the channel *name*, e.g., random or apitesting. Note that some API methods may require you to translate from the channel *name* to the channel *ID*.
 
 ### POST
 
