@@ -82,7 +82,7 @@ Your work must be submitted in your github repository in **`<username>-lab2`**, 
 
 By the deadline, your server must be running on the microcloud node/port assigned to you. I will use curl/a browser to test your running program. Make sure your server will continue running, even after you log out of the node! I recommend you learn a bit about [nohup](http://linux.101hacks.com/unix/nohup-command/).
 
-<!-- See running remotely for more information. -->
+Also, see [running remotely](https://github.com/CS601-F15/lectures/blob/master/Notes/microcloud.md) for more information. 
 
 Work submitted in misnamed directories may earn a 0. Servers that are not live when I grade the assignment may also earn a 0.
 
