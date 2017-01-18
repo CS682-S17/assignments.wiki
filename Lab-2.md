@@ -66,6 +66,7 @@ Retrieve a list of all messages ever posted to a given channel
       "message 3"
    ]
 }
+```
 
 ### Grading
 
