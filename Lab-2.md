@@ -68,27 +68,10 @@ Retrieve a list of all messages ever posted to a given channel
 }
 
 ### Grading
-##Submission##
-This lab may be resubmitted until October 23, 2015. Solutions that are not fully functional by October 23 *may* receive some partial credit. This applies to Lab 5 only.
-
-There are two steps for submitting this lab:
-
-1. Commit your code to Github and create a new release as in previous labs.
-2. Launch your server on your assigned [microcloud node and port](mcassigns.md). For example, andyai1992 will make sure his server is running on node mc01 and is listening at port 2000. See [running remotely](https://github.com/CS601-F15/lectures/blob/master/Notes/microcloud.md) for more information.
-3. Make sure your server will continue running, even after you log out of the node! I recommend you learn a bit about [nohup](http://linux.101hacks.com/unix/nohup-command/).
 
 You are expected to implement your own test suite for this assignment. You may use curl and/or a web browser for initial testing. 
 
-At minimum, your program must pass the following tests:
-
-1. Behaves correctly if given correct input.
-2. Behaves correctly if arguments are out of order.
-3. Handles multi-word post messages.
-4. Handles erroneous arguments.
-5. Handles bad token.
-6. Handles bad channel name.
-
-Part of your grade will also be dependent on your design. You are expected to have a well-designed program with modular classes that could be reused in other programs (e.g., an argument parser). Students with the top designs will be invited (not required) to show their designs to the class during lecture for extra credit. If you are interested in being considered for this opportunity please note that in a comment above your main method.
+Part of your grade will also be dependent on your design. You are expected to have a well-designed program with modular classes that could be reused in other programs. Students with the top designs will be invited (not required) to show their designs to the class during lecture for extra credit. If you are interested in being considered for this opportunity please note that in a comment above your main method.
 
 You are always invited to see me during office hours *before* your submission is due to review your code. I'll be happy to provide feedback and suggestions.
 
