@@ -7,7 +7,7 @@ Lab 2 - Message Server
 
 For this assignment you will build a basic HTTP server. The goals of this assignment are as follows:
 
-1. Become familiar sockets, HTTP, JSON and web service specifications.
+1. Become familiar with sockets, HTTP, JSON and web service specifications.
 2. Implement a simple RESTful API to respond to client HTTP requests.
 
 ## Getting Started
