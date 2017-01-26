@@ -82,7 +82,7 @@ You are always invited to see me during office hours *before* your submission is
 
 To set up your private lab 2 repository visit: [https://classroom.github.com/assignment-invitations/0dfd505d36fe7caaeeafa95f89f0ae2b](https://classroom.github.com/assignment-invitations/0dfd505d36fe7caaeeafa95f89f0ae2b)
 
-Your work must be submitted in your github repository in **`<username>-lab2`**, for example `srollins-lab2`.
+Your work must be submitted in your github repository in **`lab2-<username>`**, for example `lab2-srollins`.
 
 By the deadline, your server must be running on the microcloud [node/port assigned to you](https://github.com/CS682-S17/assignments/wiki/Microcloud-Assignments). I will use curl/a browser to test your running program. Make sure your server will continue running, even after you log out of the node! I recommend you learn a bit about [nohup](http://linux.101hacks.com/unix/nohup-command/).
 
