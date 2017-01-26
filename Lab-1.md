@@ -75,7 +75,7 @@ You are always invited to see me during office hours *before* your submission is
 
 To set up your private lab 1 repository visit this link: [https://classroom.github.com/assignment-invitations/82c8d0fd5f6f438f4d973034b70c9b5d](https://classroom.github.com/assignment-invitations/82c8d0fd5f6f438f4d973034b70c9b5d) 
 
-Your work must be submitted in your github repository in **`<username>-lab1`**, for example `srollins-lab1`. 
+Your work must be submitted in your github repository in **`lab1-<username>`**, for example `lab1-srollins`. 
 
 You *must* package your compiled code into a `jar` file that contains all `class` files required to run your program as described above. That `jar` file must be named `slackbot.jar` and be located inside of your `lab1` directory, for example `srollins-lab1/slackbot.jar`. 
 
