@@ -29,3 +29,8 @@ Storage: Each node has a 250 gigabyte SSD
 | Zhe-Xu | mc09/6000 | 6000-6049 |
 | zhuhuihuihui  | mc10/6050 | 6050-6099 |
 | RyanZhu1024 | mc11/7000 | 7000-7049 |
+| ccortezaguilera | mc12/7050 | 7050-7099 |
+| rmtrailor| mc01/8000 | 8000-8049 |
+| robreeves| mc02/8050 | 8050-8099 |
+| toropeza | mc03/9000 | 9000-9049 |
+
