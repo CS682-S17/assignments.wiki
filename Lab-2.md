@@ -22,6 +22,7 @@ Begin by familiarizing yourself with the [HTTP Request](https://www.w3.org/Proto
 4. You only need to support HTTP GET requests.
 5. Your basic server must be application independent. None of the code used to parse HTTP messages, etc, should be specific to the messaging application.
 6. Your server must be multithreaded. You will use up to 10 threads to process incoming requests concurrently.
+7. You do *not* need to persist the data. It is up to you to design an in-memory data structure to store messages that have been posted.
 
 ### Server Behavior
 
