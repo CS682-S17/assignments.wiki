@@ -1,8 +1,6 @@
 Lab 2 - Message Server
 ======================
 
-*This assignment description is in progress. It is subject to change so please do not begin work on the assignment without consulting the instructor.*
-
 ## Due Wednesday, Feb 8, 2017 - 5:00pm
 
 For this assignment you will build a basic HTTP server. The goals of this assignment are as follows:
@@ -14,7 +12,7 @@ For this assignment you will build a basic HTTP server. The goals of this assign
 
 Begin by familiarizing yourself with the [HTTP Request](https://www.w3.org/Protocols/rfc2616/rfc2616-sec5.html) and [HTTP Response](https://www.w3.org/Protocols/rfc2616/rfc2616-sec6.html) specifications.
 
-*Note, if you have previously implemented an HTTP server using raw sockets and feel comfortable with HTTP and network communication you may see the professor for an alternate assignment. You will first need to demonstrate your existing server during office hour. If approved, you may instead complete an assignment that uses existing libraries to implement a client/server application that uses [websockets](https://en.wikipedia.org/wiki/WebSocket).*
+*Note, if you have previously implemented an HTTP server using raw sockets and feel comfortable with HTTP and network communication you may see the professor for an alternate assignment. You will first need to demonstrate your existing server during office hour. If approved, you may instead complete an assignment that uses existing libraries to implement a client/server application that uses [websockets](https://en.wikipedia.org/wiki/WebSocket). Keep in mind that you will still need to modify your existing server to support this functionality for your project.*
 
 ## Requirements
 
