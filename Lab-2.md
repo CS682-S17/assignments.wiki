@@ -45,6 +45,7 @@ Posts a message to a given channel.
   * `channel` - the name of the channel in which to post the message
   * `text` - the text of the message to post
 - If the message is posted successfully the server will return a `200 - OK` with the following JSON contents. If the server encounters a problem then the value of `success` will be false.
+- If the channel does not exist, create the channel.
 
 ```json
 {
@@ -58,7 +59,7 @@ Retrieve a list of all messages ever posted to a given channel
 - Example: `http://localhost:1024/api/channels.history?channel=apitesting`
 - The following parameters are required. If any parameter is missing return a `404 - Not Found`.
   * `channel` - the name of the channel for which to retrieve the history
-- If the messages are retrieved is posted successfully the server will return a `200 - OK` with the following JSON contents. If the server encounters a problem then the value of `success` will be false. It is expected that the messages will be ordered chronologically from oldest to newest. 
+- If the messages are retrieved is posted successfully the server will return a `200 - OK` with the following JSON contents. If the server encounters a problem, or if the channel does not exist, then the value of `success` will be false. It is expected that the messages will be ordered chronologically from oldest to newest. 
 ```json
 {  
    "success":true,
