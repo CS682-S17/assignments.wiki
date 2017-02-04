@@ -49,7 +49,7 @@ Posts a message to a given channel.
 
 ```json
 {
-	"success":true,
+	"success":true
 }
 ```
 
