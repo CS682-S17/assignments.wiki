@@ -11,7 +11,7 @@ Retrieves a history of all messages for a channel. Optional to implement the API
 Response format
 ```json
 {
-  "success":[true/false]
+  "success": true,
   "messages": [
        { 
           "text": "message1", "id": "message1id"
