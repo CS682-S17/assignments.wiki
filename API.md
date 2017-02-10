@@ -1,35 +1,43 @@
 ## Web Server API
 
-GET
-/api/channels.history
--required channel=id
--optional star=[t/f]
+`/api/channels.history`
+Retrieves a history of all messages for a channel. Optional to implement the API to support an overloaded API that also allows retrieval of starred messages using the same API.
+
+- `GET`
+  -`channel` - required, specifies id of channel
+  -`star` - optional, true if response should be only starred messages in channel
+
+Response format
+```json
 {
-  "success":t/f
+  "success":[true/false]
   "messages": [
        { 
-          "text": "xxx", "id": "111"
+          "text": "message1", "id": "message1id"
        },
        {
-          "text": "yyy", "id": "222"
+          "text": "message2", "id": "message2id"
        }
   ]
 }
+```
 
+`/api/channels.star`
+Retrieves the starred messages for a channel. Must be implemented if starred option for `/api/channels.history` is not supported.
+- `GET`
+  -`channel` - required, specifies id of channel
 
+`/api/chat.postMessage`
+Posts a new message to a given channel.
+- `GET`
+  -`channel` - required, specifies id of channel
+  -`text` - required, message to add to channel
 
+`/api/message.star`
+Stars a message.
 GET
-/api/channels.star
--required channel=id
-
-GET
-/api/chat.postMessage
--required channel=id
--required text=msg
-
-GET
-/api/message.star
--required channel=id
--required messageid=id
+- `GET`
+  -`channel` - required, specifies id of channel
+  -`messageid` - required, specifies id of message to star
 
 ## Data Server API
