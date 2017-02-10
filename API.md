@@ -5,9 +5,8 @@
 Retrieves a history of all messages for a channel. Optional to implement the API to support an overloaded API that also allows retrieval of starred messages using the same API.
 
 - `GET`
-
-  -`channel` - required, specifies id of channel
-  -`star` - optional, true if response should be only starred messages in channel
+  * `channel` - required, specifies id of channel
+  * `star` - optional, true if response should be only starred messages in channel
 
 Response format
 ```json
