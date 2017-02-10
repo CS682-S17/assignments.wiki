@@ -39,7 +39,6 @@ Posts a new message to a given channel.
 ####`/api/message.star`
 
 Stars a message.
-GET
 - `GET`
   * `channel` - required, specifies id of channel
   * `messageid` - required, specifies id of message to star
