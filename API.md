@@ -27,24 +27,21 @@ Response format
 
 Retrieves the starred messages for a channel. Must be implemented if starred option for `/api/channels.history` is not supported.
 - `GET`
-
-  -`channel` - required, specifies id of channel
+  * `channel` - required, specifies id of channel
 
 ####`/api/chat.postMessage`
 
 Posts a new message to a given channel.
 - `GET`
-
-  -`channel` - required, specifies id of channel
-  -`text` - required, message to add to channel
+  * `channel` - required, specifies id of channel
+  * `text` - required, message to add to channel
 
 ####`/api/message.star`
 
 Stars a message.
 GET
 - `GET`
-
-  -`channel` - required, specifies id of channel
-  -`messageid` - required, specifies id of message to star
+  * `channel` - required, specifies id of channel
+  * `messageid` - required, specifies id of message to star
 
 ## Data Server API
