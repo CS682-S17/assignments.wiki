@@ -1,15 +1,18 @@
 
 ## Due Friday March 3, 2017
 
-*This assignment description is incomplete. Please do not begin work on the project until this disclaimer is removed.*
-
 *Demonstrations must be complete by 5pm.*
 
 For Project 1 you will implement version 1 of a Slack-like messaging service. Your service will extend Lab 2 to use a two-tier architecture. The front end web servers will respond to client web requests. The the back end data server will provide a centralized storage service that responds to requests from the front ends.
 
 Your service will provide minimal functionality. There will be no users accounts. Users can post messages to a channel that will be automatically created if it does not exist; retrieve a history of all messages from a channel; star a specific message; and retrieve starred messages from a given channel.
 
-During class we will design the API and data formats you will be required to use for communication. 
+## API
+
+During class we will finalize the API and data formats you will be required to use for communication. 
+
+Here is the current working draft: [API](https://github.com/CS682-S17/assignments/wiki/API)
+
 
 ## Requirements
 
