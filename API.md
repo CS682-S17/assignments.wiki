@@ -2,11 +2,10 @@
 
 ####`/api/channels.history`
 
-Retrieves a history of all messages for a channel. Optional to implement the API to support an overloaded API that also allows retrieval of starred messages using the same API.
+Retrieves a history of all messages for a channel. 
 
 - `GET`
   * `channel` - required, specifies id of channel
-  * `star` - optional, true if response should be only starred messages in channel
 
 Response format
 ```json
@@ -25,9 +24,25 @@ Response format
 
 ####`/api/channels.star`
 
-Retrieves the starred messages for a channel. Must be implemented if starred option for `/api/channels.history` is not supported.
+Retrieves the starred messages for a channel. 
+
 - `GET`
   * `channel` - required, specifies id of channel
+
+Response format
+```json
+{
+  "success": true,
+  "messages": [
+       { 
+          "text": "message1", "id": "message1id"
+       },
+       {
+          "text": "message2", "id": "message2id"
+       }
+  ]
+}
+```
 
 ####`/api/chat.postMessage`
 
@@ -36,11 +51,99 @@ Posts a new message to a given channel.
   * `channel` - required, specifies id of channel
   * `text` - required, message to add to channel
 
+Response format
+```json
+{
+  "success": true,
+  "id": "messageid"
+}
+```
+
 ####`/api/message.star`
 
 Stars a message.
 - `GET`
-  * `channel` - required, specifies id of channel
   * `messageid` - required, specifies id of message to star
 
+Response format
+```json
+{
+  "success": true
+}
+```
+
 ## Data Server API
+
+####`/api/chat.postMessage`
+
+Posts a new message to a given channel.
+- `GET`
+  * `channel` - required, specifies id of channel
+  * `text` - required, message to add to channel
+
+Response format
+```json
+{
+  "success": true,
+  "id": "messageid"
+}
+```
+
+####`/api/channels.history`
+
+Retrieves a history of all messages for a channel. 
+
+- `GET`
+  * `channel` - required, specifies id of channel
+
+Response format
+```json
+{
+  "success": true,
+  "messages": [
+       { 
+          "text": "message1", "id": "message1id"
+       },
+       {
+          "text": "message2", "id": "message2id"
+       }
+  ]
+}
+```
+
+####`/api/message.star`
+
+Stars a message.
+- `GET`
+  * `messageid` - required, specifies id of message to star
+
+Response format
+```json
+{
+  "success": true
+}
+```
+
+####`/api/channels.star`
+
+Retrieves the starred messages for a channel. 
+
+- `GET`
+  * `channel` - required, specifies id of channel
+  * `version` - required
+
+Response format
+```json
+{
+  "success": true,
+  "version": "123",
+  "messages": [
+       { 
+          "text": "message1", "id": "message1id"
+       },
+       {
+          "text": "message2", "id": "message2id"
+       }
+  ]
+}
+```
