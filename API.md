@@ -126,7 +126,7 @@ Response format
 
 ####`/api/channels.star`
 
-Retrieves the starred messages for a channel. 
+Retrieves the starred messages for a channel. If the version is up to date the response will *not* include the "messages" key.
 
 - `GET`
   * `channel` - required, specifies id of channel
