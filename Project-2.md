@@ -4,8 +4,8 @@ Due - Monday, April 17 - 5:00pm
 
 The goal of this project is to implement a replicated, fault tolerant data storage system for your messaging application.  There are two main requirements of your implementation:
 
-1. In a system with N data storage servers, you will tolerate the failure of up to N-1 nodes.  As long as one data storage server is available, a client request will succeed.
-2. A client will not receive stale data if fresher data is available.  If, for example, a client posts a message and then performs a read, the response the client receives must include the most recent messages unless all data storage servers storing the newest data have failed.
+1. **Fault Tolerance** - In a system with N data storage servers, you will tolerate the failure of up to N-1 nodes.  As long as one data storage server is available, a client request will succeed.
+2. **Read-My-Writes Consistency** - A front end will not receive data older than it has seen before if fresher data is available.  If, for example, a client posts a message and then performs a read, the response the client receives must include the most recent messages unless all data storage servers storing the newest data have failed.
 
 You have three design/implementation options:
 
@@ -48,9 +48,9 @@ You may design your own approach provided you meet the following requirements:
 2. All students must sign up for a demonstration.  A sign-up sheet will be made available closer to the deadline.  During your demonstration, you will be asked to do the following:
   - Run at least two instances of your web server on two different machines.
   - Run at least two instances of your data server on two different machines.
+  - Provide an overview of your code design.
+  - Show specific elements of your code and be prepared to answer questions about any portion of your code.
   - Demonstrate test cases that show your code works correctly. 
     * Replication happens correctly and strong or eventual consistency is provided.
     * Your system recovers when any component fails.
     * New components (front ends or back ends) can be added dynamically.
-  - Provide an overview of your code design.
-  - Show specific elements of your code and be prepared to answer questions about any portion of your code.
