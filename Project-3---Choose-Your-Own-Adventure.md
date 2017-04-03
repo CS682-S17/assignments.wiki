@@ -1,3 +1,5 @@
+## Choose your own adventure
+
 For this project, you will propose and implement either an extension to Project 2 or a new project related to something we have discussed during the semester. By April 20 at 2pm, you will need to submit a two-paragraph description of your extension. I will respond promptly with any comments about your proposal.  During the lecture period on April 20 you will present your proposal. You are strongly encouraged to meet with the professor early and often to discuss your ideas.
 
 For this project, you may choose to work in teams of 2. I will expect teams to complete roughly 2 times more work than individuals, and each team member will receive a grade based on my assessment of the individual contributions.
