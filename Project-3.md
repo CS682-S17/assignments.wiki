@@ -1,10 +1,12 @@
 ## Choose your own adventure
 
-For this project, you will propose and implement either an extension to Project 2 or a new project related to something we have discussed during the semester. By April 20 at 2pm, you will need to submit a two-paragraph description of your extension. I will respond promptly with any comments about your proposal.  During the lecture period on April 20 you will present your proposal. You are strongly encouraged to meet with the professor early and often to discuss your ideas.
+For this project, you will propose and implement either an extension to Project 2 or a new project related to something we have discussed during the semester. By April 20 at 2pm, you will need to submit a two-paragraph description of your extension. I will respond promptly with any comments about your proposal.  
+
+**Proposal:** During the lecture period on April 20 you will present your proposal. You are strongly encouraged to meet with the professor early and often to discuss your ideas.
 
 **Teams:** For this project, you may choose to work in teams of 2. I will expect teams to complete roughly 2 times more work than individuals, and each team member will receive a grade based on my assessment of the individual contributions.
 
-**Requirements Overview:** Your final grade will be based upon your proposal, your progress demonstrated by checkpoint 1 (see below), the functionality of your final submission, the design of your final submission, the degree of difficulty of your proposed project, and your final demonstration. Submissions that demonstrate a low level of difficulty and/or few new features will be graded accordingly.  Upon reading your proposal I will give you feedback on the level of difficulty of the project.
+**Requirements Overview:** Your final grade will be based upon your proposal, your progress demonstrated by checkpoints 1 and 2(see below), the functionality of your final submission, the design of your final submission, the degree of difficulty of your proposed project, and your final demonstration. Submissions that demonstrate a low level of difficulty and/or few new features will be graded accordingly.  Upon reading your proposal I will give you feedback on the level of difficulty of the project.
 
 **Suggestions:** Following are some ideas for Project 3. This is not meant to be an exhaustive list, and is meant to inspire your creativity. Keep in mind that I will expect the amount of work required for Project 3 to *exceed* that of Project 2. Some of these ideas may be good starting points, but may require a more thorough project to be completed for full credit.
 
